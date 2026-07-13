@@ -1,0 +1,16 @@
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/bin/Debug/net9.0/Library.Infrastructure.deps.json
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/bin/Debug/net9.0/Library.Infrastructure.dll
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/bin/Debug/net9.0/Library.Infrastructure.pdb
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/bin/Debug/net9.0/Library.ApplicationCore.dll
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/bin/Debug/net9.0/Library.ApplicationCore.pdb
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/obj/Debug/net9.0/Library.Infrastructure.csproj.AssemblyReference.cache
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/obj/Debug/net9.0/Library.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/obj/Debug/net9.0/Library.Infrastructure.AssemblyInfoInputs.cache
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/obj/Debug/net9.0/Library.Infrastructure.AssemblyInfo.cs
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/obj/Debug/net9.0/Library.Infrastructure.csproj.CoreCompileInputs.cache
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/obj/Debug/net9.0/Library.Infrastructure.sourcelink.json
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/obj/Debug/net9.0/Library..FAF1E3BF.Up2Date
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/obj/Debug/net9.0/Library.Infrastructure.dll
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/obj/Debug/net9.0/refint/Library.Infrastructure.dll
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/obj/Debug/net9.0/Library.Infrastructure.pdb
+/workspaces/AccelerateDevGHCopilot/src/Library.Infrastructure/obj/Debug/net9.0/ref/Library.Infrastructure.dll
