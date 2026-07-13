@@ -1,0 +1,12 @@
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/bin/Debug/net9.0/Library.ApplicationCore.deps.json
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/bin/Debug/net9.0/Library.ApplicationCore.dll
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/bin/Debug/net9.0/Library.ApplicationCore.pdb
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/obj/Debug/net9.0/Library.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/obj/Debug/net9.0/Library.ApplicationCore.AssemblyInfoInputs.cache
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/obj/Debug/net9.0/Library.ApplicationCore.AssemblyInfo.cs
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/obj/Debug/net9.0/Library.ApplicationCore.csproj.CoreCompileInputs.cache
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/obj/Debug/net9.0/Library.ApplicationCore.sourcelink.json
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/obj/Debug/net9.0/Library.ApplicationCore.dll
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/obj/Debug/net9.0/refint/Library.ApplicationCore.dll
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/obj/Debug/net9.0/Library.ApplicationCore.pdb
+/workspaces/AccelerateDevGHCopilot/src/Library.ApplicationCore/obj/Debug/net9.0/ref/Library.ApplicationCore.dll

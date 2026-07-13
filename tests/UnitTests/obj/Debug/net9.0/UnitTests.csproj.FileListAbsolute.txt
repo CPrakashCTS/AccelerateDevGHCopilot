@@ -1,0 +1,7 @@
+/workspaces/AccelerateDevGHCopilot/tests/UnitTests/bin/Debug/net9.0/CoverletSourceRootsMapping_UnitTests
+/workspaces/AccelerateDevGHCopilot/tests/UnitTests/obj/Debug/net9.0/UnitTests.csproj.AssemblyReference.cache
+/workspaces/AccelerateDevGHCopilot/tests/UnitTests/obj/Debug/net9.0/UnitTests.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/AccelerateDevGHCopilot/tests/UnitTests/obj/Debug/net9.0/UnitTests.AssemblyInfoInputs.cache
+/workspaces/AccelerateDevGHCopilot/tests/UnitTests/obj/Debug/net9.0/UnitTests.AssemblyInfo.cs
+/workspaces/AccelerateDevGHCopilot/tests/UnitTests/obj/Debug/net9.0/UnitTests.csproj.CoreCompileInputs.cache
+/workspaces/AccelerateDevGHCopilot/tests/UnitTests/obj/Debug/net9.0/UnitTests.sourcelink.json
